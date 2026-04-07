@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini E-Commerce</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Products</h2>
+    <h3>Product Price: ₹500</h3>
+
+    <button onclick="addCart()">Add to Cart</button>
+    <button onclick="resetCart()">Reset</button>
+
+    <p id="total">Total: ₹0</p>
+
+    <script>
+        let total = 0;
+        const price = 500;
+
+        function addCart() {
+            total += price;
+            document.getElementById("total").innerText = "Total: ₹" + total;
+        }
+
+        function resetCart() {
+            total = 0;
+            document.getElementById("total").innerText = "Total: ₹0";
+        }
+    </script>
+
+</body>
+</html>

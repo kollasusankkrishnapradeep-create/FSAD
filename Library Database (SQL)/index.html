@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Library Management</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    margin: 0;
+    padding: 0;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    color: black;
+    width: 300px;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    padding: 8px 15px;
+    background: #4ca1af;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #2c3e50;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+    color: black;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    background: #4ca1af;
+    color: white;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Library Management System</h1>
+
+    <!-- Books -->
+    <div class="card">
+        <h3>Add Book</h3>
+        <input type="number" placeholder="Book ID">
+        <input type="text" placeholder="Book Title">
+        <button>Add Book</button>
+    </div>
+
+    <!-- Members -->
+    <div class="card">
+        <h3>Add Member</h3>
+        <input type="number" placeholder="Member ID">
+        <input type="text" placeholder="Member Name">
+        <button>Add Member</button>
+    </div>
+
+    <!-- Issue Book -->
+    <div class="card">
+        <h3>Issue Book</h3>
+        <input type="number" placeholder="Issue ID">
+        <input type="number" placeholder="Book ID">
+        <input type="number" placeholder="Member ID">
+        <button>Issue</button>
+    </div>
+
+    <!-- Sample Table Display -->
+    <h2>Issue Records</h2>
+    <table>
+        <tr>
+            <th>Issue ID</th>
+            <th>Book ID</th>
+            <th>Member ID</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>101</td>
+            <td>201</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
